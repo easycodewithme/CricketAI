@@ -1,0 +1,33 @@
+{
+    "timestamp": "2025-08-14 00:06:41",
+    "scores": {
+        "footwork": 5,
+        "head_position": 9.420356750488281,
+        "swing_control": 7.2399500461478485,
+        "balance": 5.417904437447326,
+        "follow_through": 1,
+        "overall": 5.615642246816691
+    },
+    "feedback": {
+        "footwork": "Front foot is too open. Try closing your stance slightly.",
+        "head_position": "Good head position. Maintain this alignment for better balance.",
+        "swing_control": "Good elbow control. Maintain this position for better shot execution.",
+        "balance": "Leaning too much. Reduce spine angle for better balance.",
+        "follow_through": "Follow-through is too short. Extend your follow-through for better shot completion.",
+        "overall": "Good shot execution with room for improvement in specific areas."
+    },
+    "metrics": {
+        "avg_front_elbow_angle": 113.4397002768871,
+        "max_spine_lean": 52.91047781276337,
+        "min_head_knee_alignment": 2.8982162475585938,
+        "avg_front_foot_direction": 163.44099905798808
+    },
+    "phases": {
+        "stance_duration": 0,
+        "stride_duration": 0,
+        "downswing_duration": 0,
+        "follow_through_duration": 0,
+        "total_duration": 0
+    },
+    "skill_grade": "Intermediate"
+}
