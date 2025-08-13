@@ -81,6 +81,7 @@ You can modify the configuration settings in the `CONFIG` dictionary at the top 
 4. **Shot Phase Detection**: The current implementation uses simple heuristics for phase detection. A more sophisticated approach would use joint velocities and machine learning.
 
 5. **Processing Speed**: Depending on your hardware, processing may not achieve real-time performance. The code reports the average processing FPS.
+6. **Results**:[output/annotated_video.mp4](https://github.com/easycodewithme/CricketAI/blob/3e35c543fa4beff257312c1536591631f779af76/output/annotated_video.mp4)
 
 ## Advanced Features (Implemented)
 
