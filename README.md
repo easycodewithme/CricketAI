@@ -4,6 +4,11 @@
 
 This project analyzes cricket batting technique in real-time, specifically focusing on the cover drive shot. It processes video input, performs pose estimation frame-by-frame, calculates biomechanical metrics, and provides feedback on technique.
 
+
+https://github.com/user-attachments/assets/a830cc20-18bb-43e7-9387-02370e5f82f4
+
+
+
 ## Features
 
 - **Full Video Processing**: Processes the entire video in real-time (local `input.mp4` by default)
